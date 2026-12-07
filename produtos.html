@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos | AWS</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html">
+            <span class="logo" aria-label="AWS — início">AWS</span>
+        </a>
+        <button id="menu" class="menu" type="button" aria-controls="navegacao" aria-expanded="false" hidden>Menu</button>
+
+        <nav id="navegacao" aria-label="Menu principal">
+            <ul>
+                <li>
+                    <a href="./descubra_a_AWS.html">Descubra a AWS</a>
+                </li>
+                <li>
+                    <a href="./produtos.html" aria-current="page">Produtos</a>
+                </li>
+                <li>
+                    <a href="./solucoes.html">Soluções</a>
+                </li>
+                <li>
+                    <a href="./precos.html">Preços</a>
+                </li>
+                <li>
+                    <a href="./recursos.html">Recursos</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="titulo-pagina">
+            <div class="container">
+                <a class="voltar" href="index.html">Início</a>
+                <span class="separador">/</span>
+                <h1>Produtos</h1>
+                <p>A AWS oferece centenas de serviços. Estas são as categorias para começar.</p>
+            </div>
+        </div>
+
+        <section>
+            <div class="container">
+                <div class="cabecalho-secao">
+                    <h2>Categorias</h2>
+                    <div id="busca" class="busca" hidden>
+                        <label for="pesquisa">Buscar serviços</label>
+                        <input id="pesquisa" type="search" placeholder="Ex.: EC2 ou S3">
+                    </div>
+                </div>
+                <p id="sem-resultados" role="status" hidden>Nenhum serviço encontrado. Tente outro termo.</p>
+                <div class="cards">
+
+                    <article class="card">
+                        <h3>Computação</h3>
+                        <p>Servidores e execução de código.</p>
+                        <ul>
+                            <li>Amazon EC2</li>
+                            <li>AWS Lambda</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <h3>Armazenamento</h3>
+                        <p>Guarde arquivos e discos de servidores.</p>
+                        <ul>
+                            <li>Amazon S3</li>
+                            <li>Amazon EBS</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <h3>Banco de dados</h3>
+                        <p>Bancos relacionais e NoSQL gerenciados.</p>
+                        <ul>
+                            <li>Amazon RDS</li>
+                            <li>Amazon DynamoDB</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <h3>Rede</h3>
+                        <p>Redes privadas e entrega rápida de conteúdo.</p>
+                        <ul>
+                            <li>Amazon VPC</li>
+                            <li>Amazon CloudFront</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <h3>Segurança</h3>
+                        <p>Controle de acessos e identidades.</p>
+                        <ul>
+                            <li>AWS IAM</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <h3>Machine learning</h3>
+                        <p>Crie, treine e publique modelos.</p>
+                        <ul>
+                            <li>Amazon SageMaker</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Projeto escolar sobre Amazon Web Services - 2026</p>
+        <a href="index.html">Página inicial</a>
+    </footer>
+
+    <script src="./JS/script.js" defer></script>
+</body>
+</html>
